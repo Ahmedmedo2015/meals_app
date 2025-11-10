@@ -1,0 +1,21 @@
+analyzer:
+  exclude:
+    - build/**
+    - .dart_tool/**
+    - lib/generated/**
+    - test/**
+  errors:
+    unused_import: ignore
+    dead_code: ignore
+    missing_return: ignore
+    unused_local_variable: ignore
+  strong-mode:
+    implicit-casts: true
+    implicit-dynamic: true
+  language:
+    strict-casts: false
+    strict-inference: false
+
+linter:
+  rules:
+    - avoid_print
